@@ -48,7 +48,7 @@ Truveno is intended to be an open-source project built with community involvemen
 
 Contributions, ideas, discussions, and constructive feedback are welcome as the project evolves.
 
-Contribution guidelines will be published when the project is ready to welcome external contributors.
+Read the [contribution guide](CONTRIBUTING.md) before opening a pull request. Contributors sign the [Contributor License Agreement](CLA.md) once, on their first pull request.
 
 ## License
 
