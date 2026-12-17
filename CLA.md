@@ -10,7 +10,7 @@ Truveno is released under the GNU Affero General Public License v3.0 (AGPL-3.0).
 
 **"You"** means the individual who submits a Contribution and accepts this Agreement. If you contribute on behalf of an employer or another entity, see section 4.
 
-**"Project Owner"** means Renan Aquino, the founder and maintainer of the Truveno project, and any successor that takes over the maintenance of the project.
+**"Project Owner"** means Renan Victor Aquino Tavares (known as Renan Aquino, GitHub: @RenanAquino), the founder and maintainer of the Truveno project, and any successor that takes over the maintenance of the project.
 
 **"Project"** means the software and documentation in the repositories of the Truveno organization on GitHub (https://github.com/Truveno).
 
