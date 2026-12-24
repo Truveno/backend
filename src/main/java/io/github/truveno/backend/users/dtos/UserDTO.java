@@ -6,7 +6,8 @@ public record UserDTO(
     String name,
     String email,
     String truvenoNumber,
-    AccountStatus accountStatus
+    AccountStatus accountStatus,
+    boolean isEmailVerified
 ) {
     
 }

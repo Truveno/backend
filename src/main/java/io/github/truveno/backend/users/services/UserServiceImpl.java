@@ -40,11 +40,15 @@ public class UserServiceImpl implements UserService {
         if (userRepository.existsByEmail(data.email().trim().toLowerCase())) {
             throw new DataIntegrityViolationException("Email already exists");
         }
+
+        TruvenoNumberGenerator numberGenerator = new TruvenoNumberGenerator();
+        
         User user = new User();
         user.setName(data.name());
         user.setEmail(data.email().trim().toLowerCase());
-        user.setTruvenoNumber("123456789");
+        user.setTruvenoNumber(numberGenerator.generate());
         user.setPassword(passwordEncoder.encode(data.password()));
+        user.setEmailVerified(false);
         userRepository.save(user);
         
         events.publishEvent(new UserCreatedEvent(user.getId()));
@@ -57,7 +61,8 @@ public class UserServiceImpl implements UserService {
             user.getName(),
             user.getEmail(),
             user.getTruvenoNumber(),
-            user.getAccountStatus()
+            user.getAccountStatus(),
+            user.isEmailVerified()
         );
     }
     
